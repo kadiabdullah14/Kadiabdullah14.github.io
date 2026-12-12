@@ -262,6 +262,9 @@ section { padding-block: clamp(56px, 9vw, 112px); }
 }
 
 /* Portfolio page */
+.pdfview{border:1px solid var(--rule);background:var(--plate);padding:10px}
+.pdfview iframe{display:block;width:100%;height:min(88vh,980px);border:0}
+@media(max-width:760px){.pdfview{display:none}}
 .btn--light{border-color:var(--gold);color:var(--gold)}
 .btn--light:hover{background:var(--gold);color:var(--field)}
 .prose--lead{max-width:62ch}
@@ -317,7 +320,7 @@ section { padding-block: clamp(56px, 9vw, 112px); }
           <div><dt>الوسائط</dt><dd>وسائط مختلطة</dd></div>
           <div><dt>السنة</dt><dd>1448هـ · 2026م</dd></div>
         </dl>
-        <p style="margin-top:28px"><a class="btn btn--light" href="hanin/portfolio.pdf" download>تحميل ملف الإنجاز PDF</a></p>
+        <p style="margin-top:28px"><a class="btn btn--light" href="#pdf">قراءة ملف الإنجاز</a></p>
       </div>
       <figure class="hero-plate">
         <img src="hanin/final.jpg" width="1800" height="1093" alt="ثلاث لوحات دائرية زرقاء بثمار كادي برتقالية من الخرز، معلقة على ثلاثة أعمدة في قاعة العرض">
@@ -328,6 +331,14 @@ section { padding-block: clamp(56px, 9vw, 112px); }
 </header>
 
 <main class="wrap">
+
+<section id="pdf">
+  <div class="sec-head"><p class="eyebrow">Portfolio</p><h2>ملف الإنجاز</h2></div>
+  <div class="pdfview">
+    <iframe src="hanin/portfolio.pdf#view=FitH&amp;toolbar=1" title="ملف الإنجاز صدى الحنين PDF" loading="lazy"></iframe>
+  </div>
+  <p style="margin-top:16px"><a class="btn" href="hanin/portfolio.pdf" target="_blank" rel="noopener">فتح الملف في صفحة مستقلة</a></p>
+</section>
 
 <section id="idea">
   <div class="sec-head"><p class="eyebrow">Project Idea</p><h2>فكرة المشروع</h2></div>
