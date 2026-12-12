@@ -1,0 +1,545 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+body{margin:0}
+img{max-width:100%}
+[hidden]{display:none!important}
+</style>
+<title>صدى الحنين | ملف الإنجاز | كادي عبدالله</title>
+<link rel="icon" type="image/jpeg" href="logo.jpg">
+<link rel="apple-touch-icon" href="logo.jpg">
+<meta name="description" content="ملف إنجاز مشروع التخرج صدى الحنين: الانتماء من روح الطبيعة، للفنانة البصرية كادي عبدالله.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="صدى الحنين | كادي عبدالله">
+<meta property="og:image" content="hanin/final.jpg">
+<meta property="og:description" content="مشروع التخرج صدى الحنين: الانتماء من روح الطبيعة.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=IBM+Plex+Sans+Arabic:wght@300;400;500&display=swap">
+<style>
+/* Layout concept: the logo's dusty blue and cream lead. A blue bar and hero carry the signature at large size,
+   then a bone-coloured gallery wall with featured works, a quiet archive, CV, and a blue contact band with the mark. */
+:root {
+  --wall: #EFEBE3;
+  --plate: #F8F6F1;
+  --ink: #15181E;
+  --ink-2: #4A515C;
+  --rule: #D5CFC4;
+  --accent: #2F4E78;
+  --field: #3B5A80;
+  --field-glow: #5479A6;
+  --field-warm: #2C4666;
+  --field-ink: #F3EDE0;
+  --field-ink-2: #D2DAE6;
+  --field-rule: #587396;
+  --gold: #E9D9BC;
+  --font-display: 'Amiri', 'Noto Naskh Arabic', 'Times New Roman', serif;
+  --font-body: 'IBM Plex Sans Arabic', 'Segoe UI', Tahoma, 'Noto Sans Arabic', sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --wall: #0F1319;
+    --plate: #171C25;
+    --ink: #EDE8DD;
+    --ink-2: #A8B0BD;
+    --rule: #262E3A;
+    --accent: #9DB9DE;
+    --field: #2A4264;
+    --field-glow: #3B5A80;
+    --field-warm: #1D2E48;
+    --field-rule: #46628A;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --wall: #0F1319;
+  --plate: #171C25;
+  --ink: #EDE8DD;
+  --ink-2: #A8B0BD;
+  --rule: #262E3A;
+  --accent: #9DB9DE;
+  --field: #2A4264;
+  --field-glow: #3B5A80;
+  --field-warm: #1D2E48;
+  --field-rule: #46628A;
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+body {
+  direction: rtl;
+  background: var(--wall);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: 17px;
+  line-height: 1.9;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 0;
+  overflow-x: clip;
+}
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0 0 auto;
+  height: env(safe-area-inset-top, 0px);
+  z-index: 20;
+  background: var(--field);
+}
+a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: .25em; }
+a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 2px; }
+h1, h2, h3, p, figure, dl, dd { margin: 0; }
+h1, h2, h3 { text-wrap: balance; font-family: var(--font-display); font-weight: 700; line-height: 1.25; }
+p { text-wrap: pretty; }
+img { display: block; }
+bdi { unicode-bidi: isolate; }
+
+.band { margin-left: calc(-1 * max(16px, env(safe-area-inset-left, 0px))); margin-right: calc(-1 * max(16px, env(safe-area-inset-right, 0px))); }
+.wrap {
+  max-width: 1240px;
+  margin-inline: auto;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 0;
+}
+.page > .wrap { padding-left: 0; padding-right: 0; max-width: 1208px; }
+
+.eyebrow {
+  font-size: .76rem;
+  letter-spacing: .24em;
+  text-transform: uppercase;
+  color: var(--accent);
+  font-weight: 500;
+  direction: ltr;
+  text-align: right;
+}
+
+/* ---------- Top bar ---------- */
+.bar {
+  position: sticky;
+  top: env(safe-area-inset-top, 0px);
+  z-index: 9;
+  background: var(--field);
+  color: var(--field-ink);
+  border-bottom: 1px solid var(--field-rule);
+}
+.bar .wrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 2px 28px; padding-block: 8px; }
+.brand { font-family: var(--font-display); font-weight: 700; font-size: 1.3rem; text-decoration: none; }
+.nav { display: flex; flex-wrap: wrap; gap: 0 24px; font-size: .92rem; color: var(--field-ink-2); }
+.nav a { text-decoration: none; padding-block: 6px; }
+.nav a:hover { color: var(--gold); }
+@media (max-width: 760px) { .bar { position: static; } }
+
+.brand { display: inline-flex; align-items: center; gap: 10px; }
+.mark { display: block; width: 36px; height: 36px; border-radius: 50%; object-fit: cover; }
+.mark-lg { width: 92px; height: 92px; margin-bottom: 20px; }
+.sig { display: block; width: min(100%, 440px); height: auto; margin-bottom: 4px; filter: invert(1); mix-blend-mode: screen; }
+
+/* ---------- Hero ---------- */
+.hero {
+  color: var(--field-ink);
+  background:
+    radial-gradient(55% 85% at 88% 8%, var(--field-glow), transparent 62%),
+    radial-gradient(40% 55% at 6% 100%, var(--field-warm), transparent 72%),
+    var(--field);
+}
+.hero .wrap { padding-block: clamp(36px, 7vw, 88px); }
+.hero-body {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, .8fr);
+  gap: clamp(28px, 5vw, 80px);
+  align-items: center;
+}
+.latin-name { font-family: var(--font-display); font-style: italic; font-size: clamp(1.2rem, 2.2vw, 1.6rem); color: var(--gold); direction: ltr; text-align: right; line-height: 1.3; }
+.hero h1 { font-size: clamp(3.4rem, 11vw, 8rem); line-height: 1.05; margin-block: .08em .2em; }
+.hero .role { font-size: 1.15rem; }
+.hero .thesis { margin-top: 10px; max-width: 36ch; color: var(--field-ink-2); font-weight: 300; font-size: 1.08rem; }
+.facts { margin-top: clamp(28px, 4vw, 48px); display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px clamp(16px, 3vw, 36px); border-top: 1px solid var(--field-rule); padding-top: 20px; }
+.facts dt { font-size: .76rem; letter-spacing: .06em; color: var(--gold); font-weight: 500; }
+.facts dd { font-size: .95rem; color: var(--field-ink); line-height: 1.7; }
+.hero-plate { border: 1px solid var(--field-rule); padding: 10px; background: rgba(255,255,255,.035); }
+.hero-plate img { margin-inline: auto; width: auto; max-width: 100%; height: auto; max-height: 66vh; }
+.hero-plate figcaption { font-size: .85rem; color: var(--field-ink-2); padding: 10px 2px 0; font-variant-numeric: tabular-nums; }
+@media (max-width: 860px) {
+  .hero-body { grid-template-columns: minmax(0, 1fr); }
+  .facts { grid-template-columns: minmax(0, 1fr); }
+}
+
+/* ---------- Sections ---------- */
+section { padding-block: clamp(56px, 9vw, 112px); }
+.sec-head { display: grid; gap: 4px; margin-bottom: clamp(28px, 5vw, 60px); }
+.sec-head h2 { font-size: clamp(2.2rem, 5vw, 3.3rem); }
+
+.statement { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); gap: clamp(28px, 6vw, 88px); align-items: start; }
+.pull { font-family: var(--font-display); font-size: clamp(1.8rem, 3.6vw, 2.6rem); line-height: 1.55; font-weight: 700; text-wrap: balance; }
+.prose { display: grid; gap: 1.2em; max-width: 60ch; }
+.prose p { color: var(--ink-2); }
+@media (max-width: 760px) { .statement { grid-template-columns: minmax(0, 1fr); } }
+
+/* Featured works */
+.works { display: grid; gap: clamp(64px, 10vw, 128px); }
+.work { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: clamp(22px, 4.5vw, 64px); align-items: center; }
+.work--flip .label { order: -1; }
+.work--wide { grid-template-columns: minmax(0, 1fr); gap: 28px; }
+.work--wide .label { grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr); gap: 8px clamp(22px, 4.5vw, 64px); align-items: start; }
+.work--wide .label .head { grid-column: 1; }
+.work--wide .label .desc { grid-column: 2; }
+.work--wide .label { display: grid; }
+.plate { background: var(--plate); border: 1px solid var(--rule); padding: clamp(10px, 2.4vw, 26px); }
+.plate img { margin-inline: auto; width: auto; max-width: 100%; height: auto; max-height: 80vh; }
+.label { display: grid; gap: 12px; align-content: center; }
+.label h3 { font-size: clamp(1.8rem, 3.2vw, 2.4rem); }
+.meta { font-size: .88rem; color: var(--accent); font-variant-numeric: tabular-nums; font-weight: 500; }
+.desc { color: var(--ink-2); max-width: 56ch; }
+@media (max-width: 760px) {
+  .work, .work--wide .label { grid-template-columns: minmax(0, 1fr); }
+  .work--flip .label { order: 0; }
+  .work--wide .label .head, .work--wide .label .desc { grid-column: 1; }
+}
+
+/* Archive */
+.archive { column-count: 3; column-gap: clamp(20px, 3vw, 44px); }
+.card { break-inside: avoid; margin-bottom: clamp(32px, 4vw, 56px); }
+.card-in { display: grid; gap: 12px; }
+.card h3 { font-size: 1.5rem; }
+.card .plate { padding: clamp(8px, 1.4vw, 14px); }
+.card .plate img { max-height: 70vh; }
+.pair { display: flex; gap: 8px; align-items: flex-end; }
+.pair > * { min-width: 0; }
+.pair img { width: 100%; max-height: none; }
+.latin-sub { font-size: .85rem; color: var(--ink-2); direction: ltr; text-align: right; font-family: var(--font-display); font-style: italic; }
+.note { font-size: .86rem; color: var(--ink-2); border-top: 1px solid var(--rule); padding-top: 8px; }
+@media (max-width: 960px) { .archive { column-count: 2; } }
+@media (max-width: 560px) { .archive { column-count: 1; } }
+
+/* Stories */
+.stories { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(28px, 5vw, 72px); }
+.story { display: grid; gap: 14px; align-content: start; }
+.story .plate img { max-height: 420px; }
+.story h3 { font-size: clamp(1.6rem, 2.8vw, 2.1rem); }
+@media (max-width: 760px) { .stories { grid-template-columns: minmax(0, 1fr); } }
+
+.btn { justify-self: start; display: inline-block; border: 1px solid var(--ink); color: var(--ink); padding: 6px 22px; font-weight: 500; text-decoration: none; font-size: .95rem; }
+.btn:hover { background: var(--ink); color: var(--wall); }
+
+/* CV */
+.cv-wrap { background: var(--plate); border-block: 1px solid var(--rule); }
+.cv { display: grid; }
+.cv-row { display: grid; grid-template-columns: 12rem minmax(0, 1fr); gap: 8px clamp(20px, 4vw, 56px); padding-block: 24px; border-top: 1px solid var(--rule); }
+.cv-row:first-child { border-top: 0; }
+.cv-row h3 { font-size: 1.35rem; }
+.cv-row ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+.cv-row li { color: var(--ink-2); }
+.cv-row li strong { color: var(--ink); font-weight: 500; }
+.cv-row .tags { display: flex; flex-wrap: wrap; gap: 8px; }
+.cv-row .tags li { border: 1px solid var(--rule); padding: 2px 14px; font-size: .95rem; color: var(--ink); }
+@media (max-width: 760px) { .cv-row { grid-template-columns: minmax(0, 1fr); } }
+
+/* Contact */
+.footer { color: var(--field-ink); background:
+    radial-gradient(55% 90% at 12% 0%, var(--field-glow), transparent 65%),
+    var(--field); }
+.footer .wrap { padding-block: clamp(56px, 9vw, 104px) 28px; }
+.footer h2 { font-size: clamp(2.4rem, 6vw, 4.2rem); margin-top: 4px; }
+.footer .eyebrow { color: var(--gold); }
+.contacts { margin-top: clamp(28px, 5vw, 52px); display: grid; border-top: 1px solid var(--field-rule); }
+.contact { display: grid; grid-template-columns: 8rem minmax(0, 1fr) auto; gap: 8px 20px; align-items: center; padding-block: 18px; border-bottom: 1px solid var(--field-rule); }
+.contact .k { color: var(--field-ink-2); font-size: .95rem; }
+.contact .v { direction: ltr; text-align: right; font-size: clamp(1.05rem, 2.4vw, 1.4rem); overflow-wrap: anywhere; min-width: 0; }
+.contact a.v { text-decoration: none; }
+.contact a.v:hover { color: var(--gold); }
+.copy { font: inherit; font-size: .88rem; color: var(--field-ink); background: transparent; border: 1px solid var(--field-rule); padding: 6px 16px; cursor: pointer; }
+.copy:hover { border-color: var(--gold); }
+.copy-note { min-height: 1.2em; font-size: .85rem; color: var(--field-ink-2); margin-top: 8px; }
+.fine { margin-top: 32px; font-size: .82rem; color: var(--field-ink-2); }
+@media (max-width: 760px) {
+  .contact { grid-template-columns: minmax(0, 1fr) auto; }
+  .contact .k { grid-column: 1 / -1; }
+}
+
+/* Portfolio page */
+.btn--light{border-color:var(--gold);color:var(--gold)}
+.btn--light:hover{background:var(--gold);color:var(--field)}
+.prose--lead{max-width:62ch}
+.prose--lead p{font-size:1.18rem;color:var(--ink);line-height:2.05;text-align:justify}
+.note strong{color:var(--ink);font-weight:500}
+.natgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.natgrid img{width:100%;height:auto;max-height:none;aspect-ratio:1;object-fit:cover}
+@media(max-width:760px){.natgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.refs{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:10px;font-size:.88rem;color:var(--ink-2);text-align:left}
+.refs a{color:var(--accent);overflow-wrap:anywhere}
+.cv .desc{max-width:none}
+.sketches{display:grid;gap:10px;grid-template-columns:minmax(0,1fr)}
+.sk-main,.sk-grid,.sk-wide{display:grid;gap:10px}
+.sk-main img{width:100%;height:auto}
+.sk-wide img{width:100%;height:auto;max-height:360px;object-fit:cover}
+.sk-grid{grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}
+.sk-grid img{width:100%;height:auto}
+@media(min-width:860px){.sketches{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)}.sk-wide{grid-column:1/-1}}
+.display{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(22px,4.5vw,64px);align-items:center;margin-top:clamp(40px,6vw,80px)}
+.disp{display:block;width:100%;height:auto;color:var(--ink)}
+@media(max-width:760px){.display{grid-template-columns:minmax(0,1fr)}}
+.work .plate img{max-height:70vh}
+.work .note{margin-top:4px}
+</style>
+
+
+</head>
+<body>
+<div class="page" dir="rtl" lang="ar">
+
+<div class="band bar">
+  <div class="wrap">
+    <a class="brand" href="index.html"><img class="mark" src="logo.jpg" width="480" height="480" alt=""><span>كادي عبدالله</span></a>
+    <nav class="nav" aria-label="أقسام الموقع">
+      <a href="index.html#works">الأعمال</a>
+      <a href="index.html#stories">قصص مصورة</a>
+      <a href="index.html#cv">السيرة</a>
+      <a href="index.html#contact">تواصل</a>
+    </nav>
+  </div>
+</div>
+
+<header class="band hero" id="top">
+  <div class="wrap">
+    <div class="hero-body">
+      <div>
+        <p class="eyebrow" style="color:var(--gold)">Graduation Project 2</p>
+        <h1>صدى الحنين</h1>
+        <p class="role">الانتماء من روح الطبيعة</p>
+        <p class="thesis">ملف إنجاز مشروع التخرج</p>
+        <dl class="facts">
+          <div><dt>المشروع</dt><dd>مشروع التخرج 2</dd></div>
+          <div><dt>الوسائط</dt><dd>وسائط مختلطة</dd></div>
+          <div><dt>السنة</dt><dd>1448هـ · 2026م</dd></div>
+        </dl>
+        <p style="margin-top:28px"><a class="btn btn--light" href="hanin/portfolio.pdf" download>تحميل ملف الإنجاز PDF</a></p>
+      </div>
+      <figure class="hero-plate">
+        <img src="hanin/final.jpg" width="1800" height="1093" alt="ثلاث لوحات دائرية زرقاء بثمار كادي برتقالية من الخرز، معلقة على ثلاثة أعمدة في قاعة العرض">
+        <figcaption>العمل النهائي</figcaption>
+      </figure>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+<section id="idea">
+  <div class="sec-head"><p class="eyebrow">Project Idea</p><h2>فكرة المشروع</h2></div>
+  <div class="prose prose--lead"><p>تتكون عناصر العمل البصرية من ثمار الكادي البرتقالية والأشكال العضوية المتداخلة بأسلوب اللون الواحد بدرجات الأزرق ليتجه النظر إلى الثمرة وقد نفذته بالتصوير التشكيلي التجريدي بخامات متعددة ووضعت الخرز السلياني على الثمار مع إضاءة خلفية ينفذ ضوؤها من خلال الخرز فتتوهج ويعرض العمل في ثلاث لوحات دائرية أكبرها الوسطى ويسعى العمل إلى إبراز العلاقة بين الإنسان والطبيعة وإظهار كيف يحمل العنصر الطبيعي معاني شخصية ترتبط بالذاكرة حتى يصبح وسيلة تستحضر مشاعر الحنين والانتماء إلى المكان</p></div>
+</section>
+
+<section id="statement" style="padding-top:0">
+  <div class="sec-head">
+    <p class="eyebrow">Art Statement</p>
+    <h2>بيان العمل الفني</h2>
+  </div>
+  <div class="prose prose--lead"><p>ينطلق هذا المشروع حول سؤال؛ متى تتشكل لحظات الحنين والانتماء؟ وهل تتبع هذه اللحظات استرجاع موقف محدد بالماضي؟ أم أنها حالة داخلية مستمرة؟ ويتخذ من شجرة الكادي وثمارها مصدرا بصريا ورمزيا للذاكرة والارتباط بالمكان فهذه الشجرة تشبه الطريقة التي يتكون بها الانتماء إذ تمتد جذورها في اتجاهات متعددة لتمنحها الثبات كما تمتد ذكريات الإنسان وتجاربه لتكون إحساسه بالانتماء وبين هذه الامتدادات تولد لحظات الحنين التي قد يوقظها مكان مألوف أو رائحة عابرة ومن خلال إعادة تشكيل عناصر الطبيعة بأسلوب تجريدي أبحث في كيفية تحول تفاصيلها إلى رموز تستحضر مشاعر الانتماء والحنين</p></div>
+</section>
+
+<section id="inspiration" style="padding-top:0">
+  <div class="sec-head">
+    <p class="eyebrow">Inspiration</p>
+    <h2>مصادر الإلهام</h2>
+  </div>
+  <div class="plate"><div class="natgrid"><figure><img src="hanin/nature-tree.jpg" width="533" height="533" loading="lazy" alt="شجرة الكادي على ضفة ماء"></figure><figure><img src="hanin/nature-fruit.jpg" width="533" height="533" loading="lazy" alt="ثمرة الكادي البرتقالية بين أوراقها الخضراء"></figure><figure><img src="hanin/nature-flower1.jpg" width="533" height="533" loading="lazy" alt="زهرة الكادي البيضاء المغلقة"></figure><figure><img src="hanin/nature-flower2.jpg" width="533" height="533" loading="lazy" alt="زهرة الكادي المتفتحة"></figure></div></div>
+  <p class="note" style="margin-top:12px">صور مرجعية لشجرة الكادي (الباندانوس) وثمارها استخدمت لدراسة شكل الشجرة وتكوين ثمارها وألوانها وتفاصيلها</p>
+  <div class="label" style="margin-top:36px">
+    <h3>التقنية</h3>
+    <p class="meta">التصوير التشكيلي التجريدي مع توظيف الخامات والملامس والضوء</p>
+    <p class="desc">أعيد صياغة الأشكال الطبيعية المستوحاة من شجرة الكادي وثمارها بأسلوب تجريدي فأختزل التفاصيل وأبرز الأشكال العضوية والتكوينات اللونية وأوظف الملمس والضوء لإثراء التجربة البصرية</p>
+  </div>
+</section>
+
+<section id="theory" style="padding-top:0">
+  <div class="sec-head">
+    <p class="eyebrow">Theoretical Framework</p>
+    <h2>الإطار النظري</h2>
+  </div>
+  <div class="cv"><div class="cv-row"><h3>الحنين</h3><p class="desc" style="max-width:none">لا يقتصر الحنين في الفن المعاصر على الشوق إلى الماضي بل يصبح طريقة للتفكير في الذاكرة وإعادة تشكيلها (Radwan, 2022) ومن هنا جاءت ثمرة الكادي لتكون أثرا بصريا يستحضر هذا الشعور</p></div><div class="cv-row"><h3>الجذور</h3><p class="desc" style="max-width:none">تتميز شجرة الكادي بجذور هوائية تخرج من الساق وتثبت في الأرض من نقاط متعددة فتمنحها التوازن (Thomson et al., 2006) وهذه الجذور تشبه الانتماء الذي يتكون من ذكريات وتجارب متراكمة لا نراها لكنها تمنحنا الثبات</p></div><div class="cv-row"><h3>الأماكن الزرقاء</h3><p class="desc" style="max-width:none">أظهرت دراسة حديثة أن المناظر الطبيعية الزرقاء القريبة من البحار والأنهار هي أكثر الأماكن التي يحن إليها الناس (Militaru et al., 2025) ومن هنا جاء اختيار الأزرق لونا أساسيا في العمل</p></div></div>
+  <div class="label" style="margin-top:40px"><h3 style="font-size:1.35rem">المراجع</h3><ul class="refs" dir="ltr" lang="en"><li>Militaru, I. E., van Tilburg, W. A. P., Sedikides, C., Wildschut, T., &amp; Rentfrow, P. J. (2025). Searching for Ithaca: The geography and psychological benefits of nostalgic places. <i>Current Research in Ecological and Social Psychology, 8</i>, 100223. <a href="https://doi.org/10.1016/j.cresp.2025.100223" target="_blank" rel="noopener">https://doi.org/10.1016/j.cresp.2025.100223</a></li><li>Radwan, N. (2022). <i>Nostalgia</i>. University of Bern. <a href="https://doi.org/10.57936/terms.2022.1.92657" target="_blank" rel="noopener">https://doi.org/10.57936/terms.2022.1.92657</a></li><li>Thomson, L. A. J., Englberger, L., Guarino, L., Thaman, R. R., &amp; Elevitch, C. R. (2006). <i>Pandanus tectorius (pandanus): Species profiles for Pacific Island agroforestry</i> (Version 1.1). Permanent Agriculture Resources.</li></ul></div>
+</section>
+
+<section id="sketches" style="padding-top:0">
+  <div class="sec-head">
+    <p class="eyebrow">Preparatory Drawings</p>
+    <h2>الرسوم التحضيرية وطريقة العرض</h2>
+  </div>
+  <div class="sketches">
+    <div class="sk-main"><img src="hanin/sk6.jpg" width="900" height="881" loading="lazy" alt="رسم تحضيري ملون لعمل يضم ثمرة الكادي بين الأشكال العضوية"></div>
+    <div class="sk-grid"><img src="hanin/sk1.jpg" width="898" height="900" loading="lazy" alt="رسم تحضيري بالقلم الرصاص"><img src="hanin/sk2.jpg" width="900" height="875" loading="lazy" alt="رسم تحضيري بالقلم الرصاص"><img src="hanin/sk4.jpg" width="900" height="671" loading="lazy" alt="رسم تحضيري بألوان مائية زرقاء"><img src="hanin/sk5.jpg" width="900" height="560" loading="lazy" alt="رسم تحضيري بألوان مائية"></div>
+    <div class="sk-wide"><img src="hanin/sk3.jpg" width="900" height="584" loading="lazy" alt="رسم تحضيري بالقلم الرصاص لأوراق نباتية"></div>
+  </div>
+  <div class="display">
+    <div class="plate"><svg class="disp" viewBox="0 0 250 125" role="img" aria-label="رسم يوضح ثلاث لوحات دائرية تتوسطها لوحة أكبر">
+<circle cx="36" cy="56" r="34.5" fill="#A9C1E6"/><circle cx="125" cy="56" r="46" fill="#476CA5"/><circle cx="214" cy="56" r="34.5" fill="#A9C1E6"/><circle cx="112" cy="72" r="8" fill="#E2672A"/>
+<g fill="currentColor" font-size="8" text-anchor="middle" font-family="IBM Plex Sans Arabic, sans-serif"><text x="36" y="106">60 سم</text><text x="125" y="116">80 سم</text><text x="214" y="106">60 سم</text></g></svg></div>
+    <div class="label">
+      <h3>طريقة العرض</h3>
+      <p class="desc">تعرض ثلاث لوحات دائرية مترابطة بصريا تتوسطها لوحة أكبر حجما وخلف ثمار الكادي إضاءة ليد دافئة ينفذ ضوؤها من خلال الخرز فتتوهج الثمار وتظهر تفاصيلها</p>
+      <p class="meta">المسافة بين اللوحات 5 سم · مساحة العرض 210 سم × 150 سم</p>
+    </div>
+  </div>
+</section>
+
+<section id="steps" style="padding-top:0">
+  <div class="sec-head">
+    <p class="eyebrow">Stages of Execution</p>
+    <h2>مراحل التنفيذ</h2>
+  </div>
+  <div class="works">
+<article class="work">
+      <div class="plate"><img src="hanin/st1.jpg" loading="lazy" alt="رسم أولي بالقلم الرصاص على لوحة دائرية بيضاء"></div>
+      <div class="label"><p class="meta">المرحلة 1</p><h3>الرسم الأولي</h3><p class="desc">تحديد التكوين العام ورسم العناصر الأساسية بالقلم الرصاص على الأسطح الدائرية</p></div>
+    </article>
+<article class="work work--flip">
+      <div class="plate"><img src="hanin/step2.jpg" loading="lazy" alt="لوحة دائرية ملونة بالأزرق على حامل بجانب لوحات صغيرة"></div>
+      <div class="label"><p class="meta">المرحلة 2</p><h3>التلوين</h3><p class="desc">تلوين المساحات باستخدام درجات الأزرق المختلفة</p><p class="note"><strong>التجريب</strong> · نفذت في البداية لوحات صغيرة بمقاس 15×15 سم لأختبر أي الشكلين أنسب الدائري أم المربع ولأتأكد من مناسبة الألوان</p></div>
+    </article>
+<article class="work">
+      <div class="plate"><img src="hanin/st3.jpg" loading="lazy" alt="اللوحات الدائرية الثلاث بعد استكمال التلوين على الحوامل"></div>
+      <div class="label"><p class="meta">المرحلة 3</p><h3>استكمال التكوين</h3><p class="desc">استكمال العناصر العضوية وتوزيع درجات الأزرق والظلال داخل اللوحات</p><p class="note"><strong>التجريب</strong> · تعمدت أن تكون الألوان باهتة لأن الألوان الباهتة غالبا ما تأخذ المتلقي إلى الحنين دون وعي منه</p></div>
+    </article>
+<article class="work work--flip">
+      <div class="plate"><img src="hanin/step4c.jpg" loading="lazy" alt="خرز برتقالي مثبت على ثمرة الكادي"></div>
+      <div class="label"><p class="meta">المرحلة 4</p><h3>تثبيت الخرز</h3><p class="desc">تثبيت الخرز على ثمرة الكادي باستخدام صمغ الخشب الشفاف لإضافة تفاصيل ملمسية وإبراز سطح الثمرة</p><p class="note"><strong>التجريب</strong> · وجدت بعد عدة تجارب أن التحكم في الخرز يكون أفضل كلما كبرت المساحة وجربت لونا واحدا دون تدرجات فكانت النتيجة جيدة لكنها لم تكن ما أريده فجربت ثلاث مرات حتى وصلت إلى نتيجة مرضية</p></div>
+    </article>
+<article class="work">
+      <div class="plate"><div class="pair"><img style="flex:1000 1 0" src="hanin/st5a.jpg" width="1000" height="1406" loading="lazy" alt="الثمرة مضاءة من الخلف وقطعة الكرتون بفتحتها المبطنة بالقصدير"><img style="flex:1200 1 0" src="hanin/st5b.jpg" width="1200" height="930" loading="lazy" alt="قطعة الكرتون الخلفية وفتحتها المبطنة بالقصدير"></div></div>
+      <div class="label"><p class="meta">المرحلة 5</p><h3>الإضاءة الخلفية</h3><p class="desc">ثبت قطعة كرتون على خلفية اللوحة وقصصت فيها فتحة مربعة في موضع الثمرة ثم ثبت خلفها إضاءة ليد فنفذ الضوء من خلال الخرز وتوهجت الثمرة</p><p class="note"><strong>التجريب</strong> · بطنت الفتحة بورق القصدير ليعكس الضوء ويوزعه</p></div>
+    </article>
+  </div>
+</section>
+
+<section id="final" style="padding-top:0">
+  <div class="sec-head">
+    <p class="eyebrow">Final Work</p>
+    <h2>العمل النهائي</h2>
+  </div>
+  <figure class="plate"><img src="hanin/final.jpg" width="1800" height="1093" loading="lazy" alt="العمل النهائي: ثلاث لوحات دائرية زرقاء بثمار كادي برتقالية من الخرز"></figure>
+  <div class="label" style="margin-top:24px"><h3>صدى الحنين</h3><p class="meta">وسائط مختلطة · ثلاث لوحات دائرية 80 سم و60 سم · 1448هـ · 2026م</p></div>
+  <p style="margin-top:36px"><a class="btn" href="index.html#works">العودة إلى الأعمال</a></p>
+</section>
+
+</main>
+
+<div class="band cv-wrap" id="cv">
+  <div class="wrap" style="padding-block: clamp(56px, 9vw, 104px)">
+    <div class="sec-head">
+      <p class="eyebrow">CV</p>
+      <h2>السيرة الذاتية</h2>
+    </div>
+    <div class="cv">
+      <div class="cv-row">
+        <h3>التعليم</h3>
+        <ul>
+          <li><strong>بكالوريوس فنون بصرية، مسار التصوير التشكيلي</strong></li>
+          <li>جامعة الأميرة نورة بنت عبدالرحمن</li>
+        </ul>
+      </div>
+      <div class="cv-row">
+        <h3>المهارات الفنية</h3>
+        <ul class="tags">
+          <li>التصوير التشكيلي</li>
+          <li>أساسيات الطباعة والنحت والتصوير</li>
+          <li>الرسم الرقمي</li>
+          <li>معالجة الصور</li>
+          <li><bdi lang="en">Illustrator</bdi></li>
+          <li><bdi lang="en">Procreate</bdi></li>
+          <li><bdi lang="en">Adobe Express</bdi></li>
+        </ul>
+      </div>
+      <div class="cv-row">
+        <h3>المهارات المهنية</h3>
+        <ul class="tags">
+          <li>العمل ضمن فريق</li>
+          <li>إدارة الوقت والالتزام بالمواعيد</li>
+          <li>تقبّل النقد والتطوير المستمر</li>
+          <li>الإبداع والابتكار</li>
+        </ul>
+      </div>
+      <div class="cv-row">
+        <h3>الشهادات</h3>
+        <ul>
+          <li><bdi lang="en">Art of the MOOC: Activism and Social Movements</bdi> · جامعة ديوك عبر Coursera، 2026</li>
+          <li><bdi lang="en">Art of the MOOC: Experiments with Sound</bdi> · جامعة ديوك عبر Coursera، 2026</li>
+          <li><bdi lang="en">Art of the MOOC: Public Art and Pedagogy</bdi> · جامعة ديوك عبر Coursera، 2026</li>
+          <li><bdi lang="en">Art of the MOOC: Colors, Bodies, Power</bdi> · جامعة ديوك عبر Coursera، 2026</li>
+          <li><bdi lang="en">Essentials of Microsoft Word</bdi> · Coursera وجامعة الفيصل، 2026</li>
+          <li><bdi lang="en">Essentials of Microsoft Excel</bdi> · Coursera وجامعة الفيصل، 2026</li>
+        </ul>
+      </div>
+      <div class="cv-row">
+        <h3>التطوع</h3>
+        <ul>
+          <li><strong>متطوعة في فعالية العلاج بالفن</strong>، 2026</li>
+          <li>شهادة تطوع من المركز الوطني لتنمية القطاع غير الربحي، أُقيمت الفعالية في جامعة الأميرة نورة بنت عبدالرحمن</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer class="band footer" id="contact">
+  <div class="wrap">
+    <img class="mark mark-lg" src="logo.jpg" width="480" height="480" alt="شعار كادي عبدالله">
+    <p class="eyebrow">Contact</p>
+    <h2>تواصل</h2>
+    <div class="contacts">
+      <div class="contact">
+        <span class="k">إنستغرام</span>
+        <a class="v" href="https://www.instagram.com/artistt.k4" target="_blank" rel="noopener">@artistt.k4</a>
+        <span></span>
+      </div>
+      <div class="contact">
+        <span class="k">البريد الإلكتروني</span>
+        <span class="v" id="mail">kadiabdullah14@gmail.com</span>
+        <button class="copy" type="button" id="copy-mail">نسخ</button>
+      </div>
+      <div class="contact">
+        <span class="k">لينكدإن</span>
+        <a class="v" href="https://www.linkedin.com/in/kadi-al-harbi" target="_blank" rel="noopener">@kadi-al-harbi</a>
+        <span></span>
+      </div>
+    </div>
+    <p class="copy-note" id="copy-note" role="status" aria-live="polite"></p>
+    <p class="fine">© 2026 كادي عبدالله</p>
+  </div>
+</footer>
+
+</div>
+
+<script>
+(function () {
+  var btn = document.getElementById('copy-mail');
+  var note = document.getElementById('copy-note');
+  var mail = document.getElementById('mail');
+  function selectMail() {
+    var r = document.createRange();
+    r.selectNodeContents(mail);
+    var s = window.getSelection();
+    s.removeAllRanges();
+    s.addRange(r);
+  }
+  btn.addEventListener('click', function () {
+    var text = mail.textContent.trim();
+    var p;
+    try { p = navigator.clipboard.writeText(text); } catch (e) { p = Promise.reject(e); }
+    p.then(function () {
+      note.textContent = 'تم نسخ البريد الإلكتروني';
+    }).catch(function () {
+      selectMail();
+      note.textContent = 'حدّدنا البريد، انسخه من القائمة';
+    });
+    setTimeout(function () { note.textContent = ''; }, 2500);
+  });
+})();
+</script>
+
+</body>
+</html>

@@ -188,6 +188,7 @@ section { padding-block: clamp(56px, 9vw, 112px); }
 .work--wide .label { grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr); gap: 8px clamp(22px, 4.5vw, 64px); align-items: start; }
 .work--wide .label .head { grid-column: 1; }
 .work--wide .label .desc { grid-column: 2; }
+.work--wide .label .btn { grid-column: 2; }
 .work--wide .label { display: grid; }
 .plate { background: var(--plate); border: 1px solid var(--rule); padding: clamp(10px, 2.4vw, 26px); }
 .plate img { margin-inline: auto; width: auto; max-width: 100%; height: auto; max-height: 80vh; }
@@ -198,7 +199,7 @@ section { padding-block: clamp(56px, 9vw, 112px); }
 @media (max-width: 760px) {
   .work, .work--wide .label { grid-template-columns: minmax(0, 1fr); }
   .work--flip .label { order: 0; }
-  .work--wide .label .head, .work--wide .label .desc { grid-column: 1; }
+  .work--wide .label .head, .work--wide .label .desc, .work--wide .label .btn { grid-column: 1; }
 }
 
 /* Archive */
@@ -335,6 +336,18 @@ section { padding-block: clamp(56px, 9vw, 112px); }
   </div>
 
   <div class="works">
+
+    <article class="work work--wide">
+      <div class="plate"><img src="hanin/final.jpg" width="1800" height="1093" loading="lazy" alt="ثلاث لوحات دائرية زرقاء بثمار كادي برتقالية من الخرز، معلقة على ثلاثة أعمدة في قاعة العرض"></div>
+      <div class="label">
+        <div class="head">
+          <h3>صدى الحنين</h3>
+          <p class="meta">مشروع التخرج 2 · وسائط مختلطة · 2026</p>
+        </div>
+        <p class="desc">ينطلق هذا المشروع حول سؤال؛ متى تتشكل لحظات الحنين والانتماء؟ وهل تتبع هذه اللحظات استرجاع موقف محدد بالماضي؟ أم أنها حالة داخلية مستمرة؟</p>
+        <a class="btn" href="hanin.html">عرض ملف الإنجاز</a>
+      </div>
+    </article>
 
     <article class="work">
       <div class="plate"><img src="rahn.jpg" width="1769" height="1800" loading="lazy" alt="فتاة بفستان أحمر تصعد على أجهزة تصوير مكدسة نحو طاووس يقف على عدسة ضخمة"></div>
