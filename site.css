@@ -142,6 +142,25 @@ html:not(.js) .hero{background:linear-gradient(transparent 30%,var(--ultra) 85%)
 .sig{width:min(100%,520px);margin:clamp(20px,3vw,40px) auto 0;filter:invert(1);mix-blend-mode:screen}
 .fine{margin-top:28px;font-size:.95rem}
 
+.sec-row{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 24px;margin-bottom:6px}
+.sec-row .sec{margin:0}
+.all{grid-column:1/-1;justify-self:center;margin-top:clamp(40px,5vw,72px)}
+.flip .all{order:3}
+
+/* All works: rows hung at one height, nothing cropped */
+.gallery::before{display:none}
+.gallery h1{margin-bottom:.7em}
+.hang{display:flex;flex-wrap:wrap;gap:clamp(36px,4vw,60px) clamp(16px,2vw,32px);margin-bottom:clamp(40px,5vw,72px)}
+.hang article{flex:var(--r) 1 calc(var(--r)*var(--h,300px));max-width:calc(var(--r)*var(--h,300px)*1.7)}
+.hang :is(.art img,article>img){width:100%}
+.hang h2{font-size:1.15rem;margin-top:12px}
+.hang .meta{font-weight:400}
+.hang a{font-weight:600;font-size:.95rem;text-underline-offset:.3em;display:inline-block;padding-block:6px}
+.duet{display:grid;gap:0 8px;align-items:end}
+@media(min-width:1500px){.hang{--h:270px}}
+@media(max-width:1000px){.hang{--h:230px}}
+@media(max-width:600px){.hang article{flex:1 1 100%;max-width:none}}
+
 /* Close look */
 .zoom{width:100vw;height:100dvh;max-width:none;max-height:none;border:0;padding:0;background:#0b0c0f;color:var(--gesso)}
 .zoom::backdrop{background:#0b0c0f}
