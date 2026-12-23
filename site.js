@@ -51,7 +51,7 @@
     const x = c.getContext('2d'), k = Math.max(W / a.img.naturalWidth, H * .86 / a.img.naturalHeight), w = a.img.naturalWidth * k, h = a.img.naturalHeight * k;
     x.fillStyle = '#0A2A78'; x.fillRect(0, 0, W, H);
     x.drawImage(a.img, (W - w) * a.x, Math.min(0, (H * .86 - h) * a.y), w, h);
-    const g = x.createLinearGradient(0, H * .3, 0, H * .84); g.addColorStop(0, 'rgba(10,42,120,0)'); g.addColorStop(.55, 'rgba(10,42,120,.72)'); g.addColorStop(1, 'rgb(10,42,120)');
+    const g = x.createLinearGradient(0, H * .42, 0, H * .88); g.addColorStop(0, 'rgba(10,42,120,0)'); g.addColorStop(.55, 'rgba(10,42,120,.72)'); g.addColorStop(1, 'rgb(10,42,120)');
     x.fillStyle = g; x.fillRect(0, 0, W, H);
     a.w = W; a.h = H; return a.pat = ctx.createPattern(c, 'no-repeat');
   }
