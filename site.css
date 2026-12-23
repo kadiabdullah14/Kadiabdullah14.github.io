@@ -121,11 +121,6 @@ html:not(.js) .hero{background:linear-gradient(transparent 30%,var(--ultra) 85%)
 .duo .btn{margin-top:10px}
 @media(max-width:760px){.duo{grid-template-columns:minmax(0,1fr)}.duo article{padding-block:48px 56px}.duo article:last-child{padding-bottom:120px}}
 
-.play .wrap{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(20px,4vw,70px);align-items:center}
-.play .huge{font-size:clamp(3.4rem,7.2vw,7.6rem);text-align:right}
-.play .desc{margin:14px 0 26px}
-@media(max-width:860px){.play .wrap{grid-template-columns:minmax(0,1fr)}}
-
 #cv .huge{margin-bottom:.25em}
 .cv-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.4fr);gap:8px clamp(20px,4vw,70px);padding-block:clamp(20px,2.6vw,38px)}
 .cv-row h3{font-size:clamp(1.9rem,3.2vw,3rem)}
